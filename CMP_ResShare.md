@@ -4,6 +4,8 @@ This script allows players to create up to one active shared warehouse that shar
 
 Shared warehouses are identified by always being slightly damaged, which keeps it in a state of permanently burning. This is done to have some sort of visual indicator which warehouse is a shared warehouse, and which warehouse isn't. When the warehouse is being damaged by enemies you can repair it up to the initial damage factor. Make sure to stop repairing your warehouse when it's done repairing, or it will be a constant distraction for your workers.
 
+Shared warehouses can be built by typing `/make_shared` in the chat, and then building a warehouse. The first warehouse to finish building will then be set in a state of sharing.
+
 ## Commands
 
 Command | Description | Parameters | Returns
