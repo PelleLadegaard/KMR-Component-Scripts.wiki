@@ -1,6 +1,6 @@
 # CMP_ResShare
 
-This script allows players to create one active shared warehouse that shares resources with other team members. This  means that every shared warehouse in a team contains exactly the same resources at all times, and if a player increases/decreases the number of wares in their shared warehouse, that action will performed as well on the shared warehouses of the other team members.
+This script allows players to create one active shared warehouse each that shares resources with other team members. This  means that every shared warehouse in a team contains exactly the same resources at all times, and if a player increases/decreases the number of wares in their shared warehouse, that action will performed as well on the shared warehouses of the other team members.
 
 Shared warehouses are identified by always being slightly damaged, which keeps it in a state of permanently burning. This is done to have some sort of visual indicator which warehouse is a shared warehouse, and which warehouse isn't. When the warehouse is being damaged by enemies you can repair it up to the initial damage factor. Make sure to stop repairing your warehouse when it's done repairing, or it will be a constant distraction for your workers.
 
