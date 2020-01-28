@@ -14,8 +14,8 @@ Function | Description | Parameters&nbsp;&nbsp;&nbsp;| Returns
 --- | --- | --- | ---
 AddNote | <sub>Adds a note to the specified player. When you set -1 as the player it will add the note to all the players.</sub> | <sub>aPlayer : Integer<br/> aText : AnsiString</sub>
 AddNoteManual | <sub>Same as AddNote(), but it doesn't update the overlay automatically, which needs to be done manually by using UpdateOverlay().</sub> | <sub>aPlayer : Integer<br/> aText : AnsiString</sub>
-RemoveNote
+RemoveNote | <sub>Removes the oldest currently active note for the specified player. When you set -1 as the player it will remove the oldest note of all the players.</sub> | <sub>aPlayer : Integer</sub>
 RemoveNoteManual | <sub>Same as RemoveNote(), but it doesn't update the overlay automatically, which needs to be done manually by using UpdateOverlay().</sub> | <sub>aPlayer : Integer</sub>
-SetOverlayText
+SetOverlayText | <sub>Sets what text should be displayed above the notes in the overlay as a header.</sub> | <sub>aPlayer : Integer<br/> aText : AnsiString</sub>
 SetOverlayTextManual | <sub>Same as SetOverlayText(), but it doesn't update the overlay automatically, which needs to be done manually by using UpdateOverlay().</sub> | <sub>aPlayer : Integer<br/> aText : AnsiString</sub>
-UpdateOverlay
+UpdateOverlay | <sub>Updates the overlay to make sure that the newest notes and header data is being displayed. This function should only be called in conjunction with "Manual" functions.</sub>
