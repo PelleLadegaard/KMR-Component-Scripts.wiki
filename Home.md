@@ -11,4 +11,4 @@ Name | Description
 Command | A procedure that can be executed by using console commands. (https://github.com/reyandme/kam_remake/wiki/Mission-Scripts-Custom-Console-Commands)
 Function | A procedure that is designed to be used by other scripts and not just internally.
 Dependancy | A component script that needs to be included to make another component script work.
-Extension | A component script that can optionally be included to alter/enhance functionality.
+Extension | A component script that can optionally be included to alter/enhance functionality of another component script.
